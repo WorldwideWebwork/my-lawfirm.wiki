@@ -10,17 +10,17 @@ My Lawfirm is an enterprise legal practice management, case lifecycle tracking, 
 
 | Section | Document | Description |
 |---|---|---|
-| **Overview** | [Architecture & System Overview](Architecture-and-System-Overview.md) | Monorepo layout, Docker topology, system components, and tenancy model |
-| **Database** | [Database Schema Reference](Database-Schema-Reference.md) | Complete schema dictionary for 35 database tables, constraints, and seeds |
-| **API & Protocol** | [REST API & RPC Specification](REST-API-and-RPC-Specification.md) | Endpoint catalog, RPC dispatcher actions, request/response schemas |
-| **Frontend** | [Frontend SPA Architecture](Frontend-SPA-Architecture.md) | Client application structure, routing matrix, 35 controllers, and UI views |
-| **i18n Engine** | [Internationalization & i18n Engine](Internationalization-and-i18n-Engine.md) | Zero-reload 4-locale runtime engine, semantic keys, directives, CLI tools |
-| **WordPress Plugin** | [WordPress Plugin & Routing](WordPress-Plugin-and-Routing.md) | Plugin architecture, deployment modes, rewrite rules, Spark manifests |
-| **Integrations** | [WP Connectors & Integrations](WP-Connectors-and-Integrations.md) | WP Connectors API, Google Drive OAuth, AdvFinder OAB registry, Webhooks |
-| **Developer Guide** | [Developer Setup & Build Pipelines](Developer-Setup-and-Build-Pipelines.md) | Local environment, Vite dev proxy, pnpm monorepo commands, Docker setup |
-| **Security** | [Security & Multi-Tenancy](Security-and-Multi-Tenancy.md) | Multi-tenant company scoping, token auth, SQL preparation, RBAC |
-| **Releases** | [i18n Release Summary](I18N_RELEASE_SUMMARY.md) | Audit results and verification summary for 4-locale i18n release |
-| **History** | [Changelog](CHANGELOG.md) | Chronological release and modification history |
+| **Overview** | [Architecture & System Overview](Architecture-and-System-Overview) | Monorepo layout, Docker topology, system components, and tenancy model |
+| **Database** | [Database Schema Reference](Database-Schema-Reference) | Complete schema dictionary for 35 database tables, constraints, and seeds |
+| **API & Protocol** | [REST API & RPC Specification](REST-API-and-RPC-Specification) | Endpoint catalog, RPC dispatcher actions, request/response schemas |
+| **Frontend** | [Frontend SPA Architecture](Frontend-SPA-Architecture) | Client application structure, routing matrix, 35 controllers, and UI views |
+| **i18n Engine** | [Internationalization & i18n Engine](Internationalization-and-i18n-Engine) | Zero-reload 4-locale runtime engine, semantic keys, directives, CLI tools |
+| **WordPress Plugin** | [WordPress Plugin & Routing](WordPress-Plugin-and-Routing) | Plugin architecture, deployment modes, rewrite rules, Spark manifests |
+| **Integrations** | [WP Connectors & Integrations](WP-Connectors-and-Integrations) | WP Connectors API, Google Drive OAuth, AdvFinder OAB registry, Webhooks |
+| **Developer Guide** | [Developer Setup & Build Pipelines](Developer-Setup-and-Build-Pipelines) | Local environment, Vite dev proxy, pnpm monorepo commands, Docker setup |
+| **Security** | [Security & Multi-Tenancy](Security-and-Multi-Tenancy) | Multi-tenant company scoping, token auth, SQL preparation, RBAC |
+| **Releases** | [i18n Release Summary](I18N_RELEASE_SUMMARY) | Audit results and verification summary for 4-locale i18n release |
+| **History** | [Changelog](CHANGELOG) | Chronological release and modification history |
 
 ---
 
